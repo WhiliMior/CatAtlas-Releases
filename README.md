@@ -13,23 +13,27 @@ This repository distributes the Cat Atlas Windows build through GitHub Releases 
 
 ## Download and run / 下载与运行
 
-[Download Windows ZIP / 下载 Windows 包体（115.92 MiB）](https://github.com/WhiliMior/CatAtlas-Releases/releases/download/cat-atlas-windows-20261107/CatAtlas-Windows.zip) · [SHA-256](https://github.com/WhiliMior/CatAtlas-Releases/releases/download/cat-atlas-windows-20261107/CatAtlas-Windows.zip.sha256)
+[Download Windows ZIP / 下载 Windows 包体（115.93 MiB）](https://github.com/WhiliMior/CatAtlas-Releases/releases/download/cat-atlas-windows-20261218/CatAtlas-Windows.zip) · [SHA-256](https://github.com/WhiliMior/CatAtlas-Releases/releases/download/cat-atlas-windows-20261218/CatAtlas-Windows.zip.sha256)
 
 Download `CatAtlas-Windows.zip` from [Releases](https://github.com/WhiliMior/CatAtlas-Releases/releases).
 Extract **all** files into one folder, then run `CatAtlas.exe`. Keep `CatAtlas.pck`, `design_config.json`, `localization.json`, and `licenses/` beside the EXE. The build is for **Windows x64** and includes **English and Simplified Chinese** (`en`, `zh_CN`).
 
-包体发布后，请从 Releases 下载 `CatAtlas-Windows.zip`，**完整解压**后运行 `CatAtlas.exe`。请将 PCK、两个 JSON 文件和许可证目录保留在 EXE 所在目录。包体适用于 **Windows x64**，包含**英文和简体中文**。
+请从 Releases 下载 `CatAtlas-Windows.zip`，**完整解压**后运行 `CatAtlas.exe`。请将 PCK、两个 JSON 文件和许可证目录保留在 EXE 所在目录。包体适用于 **Windows x64**，包含**英文和简体中文**。
 
 ## Validated package / 已校验包体
 
 - Asset / 文件：`CatAtlas-Windows.zip`
-- Size / 大小：121,554,145 bytes — **115.92 MiB**
-- Release tag / 发布标签：`cat-atlas-windows-20261107`
-- SHA-256：`ae54c340b146b0e0078e26b7c5d7245661515f9c0cb15843c7b485414b425848`
+- Size / 大小：121,561,378 bytes — **115.93 MiB**
+- Release tag / 发布标签：`cat-atlas-windows-20261218`
+- SHA-256：`b278a11fe7d8499c50b610041e9b1a3d2fe828f48de4d62d457c3f6fff4fb5b2`
 
-ZIP CRC, archive paths, required files, and the SHA-256 digest were checked. **Windows runtime behavior has not been tested in the Linux development environment.** Package metadata is recorded in [`release/package.json`](release/package.json).
+The public ZIP was downloaded and its SHA-256 matched. The packaged Windows executable passed runtime checks and the destination confirmation dialog was checked in both languages on Windows CI.
 
-已检查 ZIP CRC、文件路径、必需文件和 SHA-256。**尚未在 Windows 上验证运行表现**；这些完整性检查不等同于游戏运行测试。
+已回下载公开 ZIP 并核对 SHA-256。正式 Windows 可执行文件通过运行检查，目的地确认弹窗已在 Windows CI 验证中英文显示。
+
+[Previous Windows release / 历史发行（2026-11-07）](https://github.com/WhiliMior/CatAtlas-Releases/releases/tag/cat-atlas-windows-20261107)。
+
+**Maintainers / 维护者：** `release/package.json` pins the historical November publishing input. Do not use it as metadata for the current download.
 
 ## Publish / 发布
 
@@ -55,7 +59,7 @@ bash scripts/publish-release.sh /path/CatAtlas-Windows.zip --publish
 
 The publishing command creates a draft Release in **`WhiliMior/CatAtlas-Releases`**, uploads the original ZIP and its checksum file, downloads the uploaded ZIP to verify its hash, publishes the Release, and checks the public download URL. It refuses to overwrite an existing Release with the same tag. No large binary is committed to Git.
 
-发布命令会在 **CatAtlas 仓库**创建草稿 Release，上传原始 ZIP 及校验文件，回读验证后发布并检查公开下载地址。不会覆盖同名 Release，包体也不会进入 Git 历史。网站的下载按钮应在发布成功并验证后指向该 Release 附件。
+发布命令会在 **CatAtlas-Releases 仓库**创建草稿 Release，上传原始 ZIP 及校验文件，回读验证后发布并检查公开下载地址。不会覆盖同名 Release，包体也不会进入 Git 历史。网站的下载按钮应在发布成功并验证后指向该 Release 附件。
 
 ## Attribution / 来源与许可证
 
